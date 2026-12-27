@@ -15,15 +15,6 @@
 
 可以用 [SHA256SUMS.txt](https://github.com/Nico6719/Super-Drift-4/releases/download/v1.0.0Pre2/SHA256SUMS.txt) 核对下载文件。发行页里的 “Source code” 是 GitHub 自动生成的仓库快照，不是游戏安装包。
 
-## Pre2 改了什么
-
-- 调整了车辆落地时的回弹和复位位置，车底阴影会跟着坡度变化。
-- 重新对齐了第 5、19 关的《Sugar & Spice》和第 16 关的《Crowd Pleasers》，调整了循环衔接。
-- 修复了小屏横屏时难度页右下角的版本号被截断的问题。点击版本号，更新窗口会从按钮展开，关闭时收回原位。
-- 新增更新检查。也可以在“游戏设置 → 版本与更新”里手动检查。
-
-[完整更新说明](https://github.com/Nico6719/Super-Drift-4/releases/tag/v1.0.0Pre2) · [历史版本](https://github.com/Nico6719/Super-Drift-4/releases)
-
 ## 遇到问题怎么反馈
 
 [提交 Bug](https://github.com/Nico6719/Super-Drift-4/issues/new?template=bug_report.md) · [提出建议](https://github.com/Nico6719/Super-Drift-4/issues/new?template=suggestion.md) · [查看已有反馈](https://github.com/Nico6719/Super-Drift-4/issues)
